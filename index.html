@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alan Yu | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Alan Yu, a creative developer.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">Alan<span class="accent">.</span></a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">關於我</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu" id="mobile-toggle">
+                <i class="ph ph-list"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <h1 class="hero-title">Building <span class="gradient-text">Digital Experiences</span> that Matter.</h1>
+                <p class="hero-description">I'm a developer passionate about crafting accessible, pixel-perfect, and
+                    performant web experiences.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h2>Creating <span class="gradient-text">Seamless</span> Web Experiences</h2>
+                    <p>I specialize in building robust, user-centric web applications. With a strong foundation in
+                        modern frontend technologies, I transform complex requirements into intuitive and beautiful
+                        interfaces.</p>
+                    <p>My toolkit includes the latest web standards, focusing on performance, accessibility, and clean
+                        code architecture.</p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <!-- Abstract visual created with CSS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-icon"><i class="ph ph-laptop"></i></div>
+                        <h3 class="project-title">E-Commerce Dashboard</h3>
+                        <p class="project-desc">A comprehensive analytics dashboard for online retailers, featuring
+                            real-time data visualization and inventory management.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <a href="#" class="project-link">View Project <i class="ph ph-arrow-right"></i></a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-icon"><i class="ph ph-chat-circle-text"></i></div>
+                        <h3 class="project-title">AI Chat Interface</h3>
+                        <p class="project-desc">Modern chat application interface integrated with LLM APIs, featuring
+                            streaming responses and markdown support.</p>
+                        <div class="project-tags">
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                        <a href="#" class="project-link">View Project <i class="ph ph-arrow-right"></i></a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-icon"><i class="ph ph-music-notes"></i></div>
+                        <h3 class="project-title">Audio Streamer</h3>
+                        <p class="project-desc">Web-based music streaming platform with custom audio visualization and
+                            playlist management.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Web Audio API</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <a href="#" class="project-link">View Project <i class="ph ph-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Let's Work <span class="gradient-text">Together</span></h2>
+                    <p>Have a project in mind or just want to say hi? I'm always open to new opportunities and
+                        collaborations.</p>
+
+                    <div class="contact-links">
+                        <a href="mailto:hello@alanyu.dev" class="contact-item">
+                            <i class="ph ph-envelope"></i>
+                            hello@alanyu.dev
+                        </a>
+                        <a href="#" class="contact-item">
+                            <i class="ph ph-linkedin-logo"></i>
+                            LinkedIn
+                        </a>
+                        <a href="#" class="contact-item">
+                            <i class="ph ph-github-logo"></i>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" rows="5" class="form-textarea" placeholder="Your Message"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Alan Yu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
